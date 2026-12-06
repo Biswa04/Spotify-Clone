@@ -60,4 +60,4 @@ This project was created to practice and improve frontend development skills, pa
 
 ## Disclaimer
 
-*This project is created for educational purposes only. It is not affiliated with or endorsed by Spotify.*
+*This project is created for educational & learning purposes only. It is not affiliated with or endorsed by Spotify.*
